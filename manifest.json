@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "Jusoya 상세 수집기",
+  "version": "1.0",
+  "description": "사이트 상세 정보를 수집합니다 (이름, 외부 링크)",
+  "permissions": ["activeTab", "scripting"],
+  "action": {},
+  "content_scripts": [
+    {
+      "matches": ["*://jusoya.com/bbs/board.php*"],
+      "js": ["content.js"]
+    }
+  ]
+}
